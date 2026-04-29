@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montar ficha de treino</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" type="image/png" href="/biceps.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Kanit:wght@100;200;300;400;500;600;700;800;900&display=swap" 
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Varela+Round&display=swap"
+rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=chevron_left,chevron_right" />
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <ul class="navLinks">
+
+                <li><a class="logo" href="/home/index.html">InfoFit</a></li>
+            </ul>
+            
+            <ul class="navLinks">
+
+                <li><a href="/superior/index.html">Superior</a></li>
+                <li><a href="/inferior/index.html">Inferior</a></li>
+                
+                <div class="dropdown">
+                    
+                    <li><a class="dropbtn">Cadastros</a></li>
+                    
+                    <div class="dropdown-content">
+                        
+                        <a href="/cadastros/adicionar exercicio/index.html">Adicionar exercício</a>
+                        <a href="/cadastros/montar ficha/index.html">Montar ficha</a>
+                        
+                    </div>
+                </div>  
+                
+                <div class="dropdown">
+                    
+                    <li><a class="dropbtn">Listas</a></li>
+                    
+                    <div class="dropdown-content">
+                        
+                        <a href="/listas/lista de exercicios/index.html">Exercícios</a>
+                        <a href="/listas/lista de fichas/index.html">Fichas</a>
+                        
+                    </div>
+                </div>  
+                
+                <li><a href="/ficha/index.html">Fichas</a></li>
+               
+                
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container-pai">
+                
+            <h1>Ficha de treino</h1>
+
+                <h3>Nome: </h3>
+
+                <input type="text" id="nomePessoa" placeholder="Nome">
+
+                <div class="radiosABCDEF">
+
+                    <h3>Treino:</h3>
+
+                    <input type="radio" name="abcdef" id="a" value="A">
+                    <label for="a">A</label>
+
+                    <input type="radio" name="abcdef" id="b" value="B">
+                    <label for="b">B</label>
+                            
+                    <input type="radio" name="abcdef" id="c" value="C">
+                    <label for="c">C</label>
+
+                    <input type="radio" name="abcdef" id="d" value="D">
+                    <label for="d">D</label>
+
+                    <input type="radio" name="abcdef" id="e" value="E">
+                    <label for="e">E</label>
+
+                    <input type="radio" name="abcdef" id="f" value="F">
+                    <label for="f">F</label> 
+
+                </div>
+
+
+                <h3>Músculos:</h3> 
+
+                <div id="selectsMusculos">
+
+                    <select id="musculo-1" class="classSelectMusculos" onchange="atualizarComSelectMusculo(this)">
+
+                        <option value="" disabled selected>Selecione um músculo</option>
+                        <option value="peitoral">Peitoral</option>
+                        <option value="ombro">Ombro</option>
+                        <option value="triceps">Tríceps</option>
+                        <option value="biceps">Bíceps</option>
+                        <option value="antebraco">Antebraço</option>
+                        <option value="abdomen">Abdômen</option>
+                        <option value="trapezio">Trapézio</option>
+                        <option value="costas">Costas</option>
+                        <option value="dorsal">Dorsal</option>
+                        <option value="quadriceps">Quadríceps</option>
+                        <option value="posterior">Posterior de coxa</option>
+                        <option value="gluteo">Glúteo</option>
+                        <option value="panturrilha">Panturrilha</option>
+                        
+                    </select>
+                       
+                </div>
+                <div class="btnsSelect">
+
+                    <button id="btnAddMusculo" disabled onclick="addMusculo()">+</button>
+                    <button id="btnDeleteMusculo" onclick="deletarMusculo()">-</button>
+
+                </div>
+
+                <h3>Exercícios:</h3>
+
+                <div id="selectsExercicios">
+
+
+                    <select id="exercicios1" class="exercicios">
+
+                        <option value="" disabled selected>Selecione o exercício</option>
+
+                    </select>
+
+                    <select id="exercicios2" class="exercicios">
+
+                        <option value="" disabled selected>Selecione o exercício</option>
+
+                    </select>
+
+                    <select id="exercicios3" class="exercicios">
+
+                        <option value="" disabled selected>Selecione o exercício</option>
+
+                    </select>
+
+                    <select id="exercicios4" class="exercicios">
+
+                        <option value="" disabled selected>Selecione o exercício</option>
+
+                    </select>
+
+                    
+                </div>
+                <div class="btnsSelect">
+
+                    <button id="btnAddExercicio" onclick="addExercicio()">+</button>
+                    <button id="btnDeleteExercicio" onclick="deletarExercicio()">-</button>
+
+                </div>
+
+                <button id="cadastrar" onclick="cadastrar()">Cadastrar</button>
+                <div id="relatorio"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

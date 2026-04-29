@@ -1,0 +1,109 @@
+body{
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: white;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    color: black;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+a{
+    text-decoration: none;
+    color: black;
+    transition: color 0.15s ease-in-out;
+    font-size: 32px;
+}
+a:hover{
+    color: rgb(146, 142, 142)
+}
+li{
+    list-style-type: none;
+}
+nav{
+    width: 100%;
+    background: rgb(230,116,10);
+    background: linear-gradient(180deg, rgba(230,116,10,1) 0%, rgba(255,176,0,1) 91%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    display: flex;
+    gap: 50px;
+}
+ul.navLinks{
+    justify-content: center;
+    margin-right: 40px;
+}
+.dropdown>.dropbtn{
+    border: none;
+}
+.dropdown a{
+    display: block;
+}
+.dropdown .dropdown-content{
+    display: none;
+    position: absolute; 
+    background-color: rgba(255,176,0,1);
+    border: 3px solid black;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.dropdown-content{
+    padding: 10px 15px;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+.tabela{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+table{
+    border-collapse: collapse;
+    border: 2px solid rgb(255,176,1);
+}
+th, td{
+    border: 2px solid rgb(255,176,1);
+    padding: 5px;
+    text-align: center;
+}
+#btn{
+    font-weight: bold;
+    color: black;
+    background-color: red;
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 40px;
+    height: 30px;
+    cursor: pointer;
+    transition: 150ms;
+}
+#btn:hover{
+    background-color: rgb(116, 57, 57);
+    transition: 150ms;
+}
+#btn:active{
+    transform: scale(0.9);
+}
+input[type=button]:hover {
+    background-color: rgb(43, 42, 42);
+    transition: 150ms;
+  }
+input[type=button]:active{
+    transform: scale(0.99);
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar exercícios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" type="image/png" href="/biceps.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Kanit:wght@100;200;300;400;500;600;700;800;900&display=swap" 
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+    rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Varela+Round&display=swap"
+rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <ul class="navLinks">
+
+                <li><a class="logo" href="/home/index.html">InfoFit</a></li>
+            </ul>
+            
+            <ul class="navLinks">
+
+                <li><a href="/superior/index.html">Superior</a></li>
+                <li><a href="/inferior/index.html">Inferior</a></li>
+                
+                <div class="dropdown">
+                    
+                    <li><a class="dropbtn">Cadastros</a></li>
+                    
+                    <div class="dropdown-content">
+                        
+                        <a href="/cadastros/adicionar exercicio/index.html">Adicionar exercício</a>
+                        <a href="/cadastros/montar ficha/index.html">Montar ficha</a>
+                        
+                    </div>
+                </div>  
+                
+                <div class="dropdown">
+                    
+                    <li><a class="dropbtn">Listas</a></li>
+                    
+                    <div class="dropdown-content">
+                        
+                        <a href="/listas/lista de exercicios/index.html">Exercícios</a>
+                        <a href="/listas/lista de fichas/index.html">Fichas</a>
+                        
+                    </div>
+                </div>  
+                
+                <li><a href="/ficha/index.html">Fichas</a></li>
+               
+                
+            </ul>
+        </nav>
+    </header>
+<br>    
+
+<div class="container-pai">
+    
+    <h1>Cadastro de exercícios</h1>
+
+    <form>
+
+        <input type="text" id="exercicio" placeholder="Exercício">
+
+        <select name="musculo" id="musculo">
+            <option value="" disabled selected>Músculo alvo</option>
+            <option value="peitoral">Peitoral</option>
+            <option value="ombro">Ombro</option>
+            <option value="triceps">Tríceps</option>
+            <option value="biceps">Bíceps</option>
+            <option value="antebraco">Antebraço</option>
+            <option value="abdomen">Abdômen</option>
+            <option value="trapezio">Trapézio</option>
+            <option value="costas">Costas</option>
+            <option value="dorsal">Dorsal</option>
+            <option value="quadriceps">Quadríceps</option>
+            <option value="posterior">Posterior de coxa</option>
+            <option value="gluteo">Glúteo</option>
+            <option value="panturrilha">Panturrilha</option>
+        </select>
+        
+        <input type="text" id="enfase" placeholder="Ênfase">
+        <input type="text" id="gif" placeholder="URL de GIF">
+        
+        <select name="qualidade" id="qualidade">
+            <option value="" disabled selected>Qualidade</option>
+            <option value="incrivel">Incrível</option>
+            <option value="muito bom">Muito bom</option>
+            <option value="bom">Bom</option>
+            <option value="mediano">Mediano</option>
+            <option value="ruim">Ruim</option>
+        </select>
+
+        <div class="radios">
+
+            <p>Tipo do exercício:</p>
+
+            <input type="radio" id="pesoLivre" name="tipo" value="peso livre">
+            <label for="pesoLivre">Peso Livre</label>
+
+            <input type="radio" id="maquina" name="tipo" value="maquina">
+            <label for="maquina">Máquina</label>
+
+            <input type="radio" id="polia" name="tipo" value="polia">
+            <label for="polia">Polia</label>
+
+            <p>Tipo de pegada:</p>
+
+            <input type="radio" id="pronada" name="pegada" value="pronada">
+            <label for="pronada">Pronada</label>
+
+            <input type="radio" id="neutra" name="pegada" value="neutra">
+            <label for="neutra">Neutra</label>
+
+            <input type="radio" id="supinada" name="pegada" value="supinada">
+            <label for="supinada">Supinada</label>
+            
+            <input type="radio" id="pegLivre" name="pegada" value="livre">
+            <label for="pegLivre">Livre</label>
+            
+            <p>Membros:</p>
+            
+            <input type="radio" id="superior" name="membros" value="superior">
+            <label for="superior">Superiores</label>
+            
+            <input type="radio" id="inferior" name="membros" value="inferior">
+            <label for="inferior">Inferiores</label><br><br>
+            
+            <input type="button" value="Cadastrar" onclick="cadastrar()"><br><br>
+
+        </div>
+
+    </form>
+
+    <div id="relatorio"></div>
+    <br>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
